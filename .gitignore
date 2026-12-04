@@ -1,0 +1,36 @@
+# Staged binaries & game assets (not committed)
+/dist/
+/deps/
+
+# Build outputs
+/engine/build/
+/cstrike/build/
+/dedicated_server/build/
+/server_gamedll/build/
+build/
+
+# Waf cache
+.waf3-*
+.lock-waf*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled binaries & debug symbols
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+*.pk3
+*.suo
+*.user
+.vs/
